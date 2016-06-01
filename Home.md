@@ -1,11 +1,11 @@
 # To Do
 
-OceanHarvest – Tuam
-VetAqua International – Oranmore
-Atlantic Veterinary Services – Oranmore
-Arcadia / Arramara Teo – Kilkieran
-iHub at GMIT Dublin Road
-NUIG facility – Carna
+* OceanHarvest – Tuam
+* VetAqua International – Oranmore
+* Atlantic Veterinary Services – Oranmore
+* Arcadia / Arramara Teo – Kilkieran
+* iHub at GMIT Dublin Road
+* NUIG facility – Carna
 
 ## Galway-based organisations that are at least majoring in marine-related activity
 
