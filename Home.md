@@ -37,6 +37,12 @@
 * DONE www.koralsea.com
 * DONE www.oceanfeed.ie (winner of an Irish Times Innovation Award in 2015)
 * DONE www.nuigalway.ie/ryaninstitute/facilities/carnaresearchstation/
+
+## Galway-based companies that have some marine-related connection
+
+* DONE www.wardandburke.com (builds bridges and more)
+* DONE www.dubarry.ie (the Dubarry Deck range is a market leader)
+* DONE https://www.facebook.com/The-Galway-Food-Company-1650364308527942/ (some seaweed ingredients in one of their biscuits)
  
 ## Galway-based fish/seafood companies (not an exhaustive list)
 
@@ -47,9 +53,3 @@
 * www.iascmara.ie
 * www.kellyoysters.com
 * www.smokehouse.ie
- 
-## Galway-based companies that have some marine-related connection
-
-* www.wardandburke.com (builds bridges and more)
-* DONE www.dubarry.ie (the Dubarry Deck range is a market leader)
-* https://www.facebook.com/The-Galway-Food-Company-1650364308527942/ (some seaweed ingredients in one of their biscuits)
