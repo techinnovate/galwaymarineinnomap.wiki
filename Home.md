@@ -1,11 +1,32 @@
+# Done
+
+* Pat Rynn Engineering
+* Wood Group Kenny
+* Port of Galway / Galway Harbour Company
+* JFC Manufacturing / JFC Marine
+* Geomara
+* RealSim (ICT Visualisation Technology)
+* Bow Waves (Marine Training and Leisure Activities)
+
 # To Do
 
-* OceanHarvest – Tuam
-* VetAqua International – Oranmore
-* Atlantic Veterinary Services – Oranmore
-* Arcadia / Arramara Teo – Kilkieran
-* iHub at GMIT Dublin Road
-* NUIG facility – Carna
+* OceanHarvest (Tuam)
+* VetAqua International (Oranmore)
+* Atlantic Veterinary Services (Oranmore)
+* Irish Seafood Producers Group (Kilkieran)
+* Arcadia / Arramara Teo (Kilkieran)
+* iHub / Innovation Hubs (GMIT)
+* Carna Facility (NUI Galway)
+* Ard Precision (Vessel Operator)
+* Marine Technology Limited (Marine Engineering)
+* Ocean Crest Marine (Diving Services)
+* Aquafact International (Environmental Surveys)
+* RPS Marine (Marine Environmental Services)
+* Arup (Engineer Consultants)
+* L&M Keating Ltd (Marine Engineering)
+* AMICUS (Computer-Aided Design and Mapping Solutions)
+* Eachtrai Aigein Teoranta (Diving Services)
+* Monterrey (Modelling and Software Solutions)
 
 ## Galway-based organisations that are at least majoring in marine-related activity
 
