@@ -11,6 +11,7 @@
 * VetAqua International (Oranmore)
 * Atlantic Veterinary Services (Oranmore)
 * Irish Seafood Producers Group (Kilkieran)
+* Aquafact International (Environmental Surveys)
 
 # To Do
 
@@ -20,7 +21,6 @@
 * Ard Precision (Vessel Operator)
 * Marine Technology Limited (Marine Engineering)
 * Ocean Crest Marine (Diving Services)
-* Aquafact International (Environmental Surveys)
 * RPS Marine (Marine Environmental Services)
 * Arup (Engineer Consultants)
 * L&M Keating Ltd (Marine Engineering)
