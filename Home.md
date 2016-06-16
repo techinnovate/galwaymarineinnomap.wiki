@@ -30,13 +30,13 @@
 ## Galway-based organisations that are at least majoring in marine-related activity
 
 * DONE www.bim.ie (has a regional office in Galway)
-* www.seavite.ie
-* www.sigma-x.net
-* www.rinamara.com
-* www.irishseaweedconsultancy.com
-* www.koralsea.com
-* www.oceanfeed.ie (winner of an Irish Times Innovation Award in 2015)
-* www.nuigalway.ie/ryaninstitute/facilities/carnaresearchstation/
+* DONE www.seavite.ie
+* DONE www.sigma-x.net
+* DONE www.rinamara.com
+* DONE www.irishseaweedconsultancy.com
+* DONE www.koralsea.com
+* DONE www.oceanfeed.ie (winner of an Irish Times Innovation Award in 2015)
+* DONE www.nuigalway.ie/ryaninstitute/facilities/carnaresearchstation/
  
 ## Galway-based fish/seafood companies (not an exhaustive list)
 
