@@ -51,5 +51,5 @@
 ## Galway-based companies that have some marine-related connection
 
 * www.wardandburke.com (builds bridges and more)
-* www.dubarry.ie (the Dubarry Deck range is a market leader)
+* DONE www.dubarry.ie (the Dubarry Deck range is a market leader)
 * https://www.facebook.com/The-Galway-Food-Company-1650364308527942/ (some seaweed ingredients in one of their biscuits)
