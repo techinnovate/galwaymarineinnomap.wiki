@@ -12,14 +12,14 @@
 * Atlantic Veterinary Services (Oranmore)
 * Irish Seafood Producers Group (Kilkieran)
 * Aquafact International (Environmental Surveys)
-
-# To Do
-
 * Arcadia / Arramara Teo (Kilkieran)
 * iHub / Innovation Hubs (GMIT)
 * Carna Facility (NUI Galway)
 * Ard Precision (Vessel Operator)
 * Marine Technology Limited (Marine Engineering)
+
+# To Do
+
 * Ocean Crest Marine (Diving Services)
 * RPS Marine (Marine Environmental Services)
 * Arup (Engineer Consultants)
