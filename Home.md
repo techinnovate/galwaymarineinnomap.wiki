@@ -17,20 +17,19 @@
 * Carna Facility (NUI Galway)
 * Ard Precision (Vessel Operator)
 * Marine Technology Limited (Marine Engineering)
+* Ocean Crest Marine (Diving Services)
+* RPS Marine (Marine Environmental Services)
+* Eachtrai Aigein Teoranta (Diving Services)
+* Monterrey (Modelling and Software Solutions)
+* NOT ADDED Arup (Engineer Consultants)
+* NOT ADDED L&M Keating Ltd (Marine Engineering)
+* NOT ADDED AMICUS (Computer-Aided Design and Mapping Solutions)
 
 # To Do
 
-* Ocean Crest Marine (Diving Services)
-* RPS Marine (Marine Environmental Services)
-* Arup (Engineer Consultants)
-* L&M Keating Ltd (Marine Engineering)
-* AMICUS (Computer-Aided Design and Mapping Solutions)
-* Eachtrai Aigein Teoranta (Diving Services)
-* Monterrey (Modelling and Software Solutions)
-
 ## Galway-based organisations that are at least majoring in marine-related activity
 
-* www.bim.ie (has a regional office in Galway)
+* DONE www.bim.ie (has a regional office in Galway)
 * www.seavite.ie
 * www.sigma-x.net
 * www.rinamara.com
