@@ -7,13 +7,13 @@
 * Geomara
 * RealSim (ICT Visualisation Technology)
 * Bow Waves (Marine Training and Leisure Activities)
-
-# To Do
-
 * OceanHarvest (Tuam)
 * VetAqua International (Oranmore)
 * Atlantic Veterinary Services (Oranmore)
 * Irish Seafood Producers Group (Kilkieran)
+
+# To Do
+
 * Arcadia / Arramara Teo (Kilkieran)
 * iHub / Innovation Hubs (GMIT)
 * Carna Facility (NUI Galway)
